@@ -8,6 +8,6 @@ Components (reusable across scenes)
 | --- Button
 Scenes
 | --- BoostView
-| --- CategoryPicker
+| --- CategoryList
 
 ```
